@@ -35,9 +35,3 @@ Repositório central com a apresentação e os links dos projetos acadêmicos de
 - **Repositório:** [github.com/kcsalazar/arvore-binaria-disco](https://github.com/kcsalazar/arvore-binaria-disco)
 - **Tecnologias:** C (C11, biblioteca padrão)
 - **Descrição:** Árvore binária de busca persistente em disco, em que cada nó ocupa uma página fixa de 4096 bytes em um arquivo, com metapágina, busca e inserção, impressão tabulada e interface de linha de comando. Trabalho individual da disciplina Estrutura de Dados II (UEPG, 2025), com comentários linha a linha no código, conforme pedido na atividade.
-
-
----
-
-
-**Autora:** Karoline Carvalho Salazar ([@kcsalazar](https://github.com/kcsalazar))
