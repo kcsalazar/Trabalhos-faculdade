@@ -13,7 +13,7 @@ Repositório central com a apresentação e os links dos projetos acadêmicos de
 - **Descrição:** Sistema universitário para cadastro de recursos (laboratórios, auditórios e equipamentos), agendamento de reservas com detecção de conflitos de horário, políticas de validação por categoria com padrão Strategy e histórico centralizado de alterações. Possui interface web local e menu de terminal.
 
 
-### 2. Acervo — Análise de Algoritmos
+### 2. Acervo — Algoritmos e Programação
 - **Repositório:** [github.com/kcsalazar/acervo-biblioteca](https://github.com/kcsalazar/acervo-biblioteca)
 - **Tecnologias:** Python 3, Tkinter, JSON
 - **Descrição:** Aplicação desktop para gerenciamento de acervo de livros, cadastro de leitores, controle de empréstimos e devoluções, busca e ordenação em tempo real, histórico de movimentações, capas com caminhos portáveis e exportação de relatório do catálogo.
